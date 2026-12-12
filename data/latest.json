@@ -1,8 +1,6 @@
 {
-    "Low_Bid": 3718.2,
-    "High_Ask": 3718.4,
-    "International_24_USD_Sell": 119.56,
-    "International_24_USD_Buy": 119.56,
-    "Last_Record": 1797008400,
-    "last_update_timestamp": "Fri Dec 11 17:15:08 2026"
+    "gold": "N/A",
+    "status": "fallback",
+    "note": "source unavailable",
+    "last_update_timestamp": "Sat Dec 12 08:52:27 2026"
 }
